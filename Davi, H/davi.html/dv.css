@@ -1,0 +1,255 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    color: black;
+    background-color: black;
+    padding: 10px;
+}
+
+h1 {
+    color: antiquewhite;
+    padding: 10px;
+}
+
+nav a {
+    color: rgb(8, 8, 8);
+    padding: 15px 25px;
+    font-size: 15px;
+    text-decoration: none;
+    background-color: rgb(109, 106, 106);
+    border-radius: 50px;
+}
+
+nav {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+main {
+    padding: 40px;
+    color: black;
+}
+
+.texto-clarinete {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.texto1 {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.texto2 {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.antigo {
+    margin-bottom: 20px;
+}
+
+
+/* Organiza os cards lado a lado */
+
+.container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* Espaço entre cada card */
+    margin-bottom: 30px;
+    /* Espaço antes de começar o texto */
+    flex-wrap: wrap;
+    /* Se não couber na largura, eles descem */
+}
+
+
+/* Estilo de cada Card individual */
+
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Sombra para dar profundidade */
+    border-top: 4px solid #d4af37;
+    /* Um 
+detalhe dourado no topo */
+}
+
+transition: transform 0.3s ease;
+
+/* Efeito ao passar o rato */
+
+.card:hover {
+    transform: translateY(-5px);
+    /* O card "sobe" ligeiramente */
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    font-weight: bold;
+}
+
+.davi {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.veja {
+    font-size: 35px;
+}
+
+.card-foto {
+    background-color: #f8f8f8;
+    /* Cor de fundo clara igual à foto */
+    border: 2px solid #d4af37;
+    /* Borda dourada fina */
+    border-radius: 15px;
+    /* Bordas arredondadas */
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    /* Largura maior para caber o clarinete longo */
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.legenda-foto {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+    text-transform: lowercase;
+    /* Para manter o estilo da sua foto */
+}
+
+.imagem-full {
+    width: 100%;
+    /* Faz a imagem ocupar a largura total do card */
+    height: auto;
+    /* Mantém a proporção (não achata a foto) */
+    display: block;
+    border-radius: 8px;
+}
+
+.criadord {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* Espaço entre cada card */
+    margin-bottom: 30px;
+    /* Espaço antes de começar o texto */
+    flex-wrap: wrap;
+}
+
+.cardsd {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #d4af37;
+}
+
+transition: transform 0.3s ease;
+.cardsd:hover {
+    transform: translateY(-5px);
+}
+
+.cardsd h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.cardsd p {
+    color: #666;
+    font-weight: bold;
+}
+
+.cardf {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* Espaço entre cada card */
+    margin-bottom: 30px;
+    /* Espaço antes de começar o texto */
+    flex-wrap: wrap;
+}
+
+.cardpb {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #120165;
+}
+
+transition: transform 0.3s ease;
+.cardpb:hover {
+    transform: translateY(-5px);
+}
+
+.cardpb h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.cardpb p {
+    color: #666;
+    font-weight: bold;
+}
+
+.cardf {
+    background-color: #f8f8f8;
+    /* Cor de fundo clara igual à foto */
+    border: 2px solid #0f0353;
+    /* Borda dourada fina */
+    border-radius: 15px;
+    /* Bordas arredondadas */
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 200px;
+    /* Largura maior para caber o clarinete longo */
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cardpb h3 {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+    text-transform: lowercase;
+    /* Para manter o estilo da sua foto */
+}
+
+.imagem-fulls {
+    width: 100%;
+    /* Faz a imagem ocupar a largura total do card */
+    height: auto;
+    /* Mantém a proporção (não achata a foto) */
+    display: block;
+    border-radius: 8px;
+}
